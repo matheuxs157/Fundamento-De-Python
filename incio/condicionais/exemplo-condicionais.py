@@ -18,4 +18,4 @@ if x >=5 :
    print("fim do programa")
 
 else : 
-   print("x é menor a 5")
+   print("x é menor a 5")   
